@@ -69,3 +69,14 @@ This project originated from coursework in the Applied AI and Data Science Progr
 The dataset and project objectives were provided as educational materials. The code, analysis, visualizations, conclusions, and repository structure were developed by me as part of the course assignment.
 
 This repository is intended for educational, portfolio, and professional-development purposes.
+## Copyright and Portfolio Use
+
+© 2026 Jessica Pack. All Rights Reserved.
+
+This repository is published solely to demonstrate skills and knowledge acquired through the MIT Professional Education Applied AI and Data Science Program (AAIDSP), delivered through Great Learning.
+
+Visitors are welcome to review the contents for educational, portfolio, and evaluation purposes. No permission is granted to copy, redistribute, modify, republish, commercialize, or submit this work as their own.
+
+The code, analysis, visualizations, written interpretations, and repository organization represent original work completed as part of program coursework and are protected by copyright.
+
+For reuse requests, please contact the repository owner.
