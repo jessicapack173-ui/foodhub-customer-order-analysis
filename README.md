@@ -15,6 +15,21 @@
 - Applied Data Science
 - Business Analytics
 
+## Project Report
+
+The complete project report is available in the repository:
+
+📄 **reports/FoodHub_Data_Analysis_Report.pdf**
+
+The report includes:
+
+- Exploratory Data Analysis (EDA)
+- Statistical summaries
+- Data visualizations
+- Business recommendations
+- Customer behavior analysis
+- Restaurant and cuisine performance analysis
+
 ## Project Overview
 
 This project analyzes FoodHub restaurant order data to identify customer ordering patterns, cuisine popularity, restaurant performance, customer satisfaction trends, and delivery efficiency metrics.
