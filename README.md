@@ -48,6 +48,20 @@ The analysis demonstrates the use of Python-based data analytics techniques to t
 - Business Analytics
 - Jupyter Notebooks
 
+## Sample Visualizations
+
+### Order Cost Distribution
+
+![Order Cost Distribution](images/order_count_by_cost.png)
+
+This visualization shows the distribution of order values across the FoodHub platform.
+
+### Service Time, Cost, and Rating Relationships
+
+![Service Time and Ratings](images/service_time_cost_rating_jointplot.png)
+
+This visualization explores the relationship between food preparation time, delivery time, order cost, and customer feedback.
+
 ## Repository Contents
 
 - `notebooks/foodhub_analysis.ipynb` - Jupyter notebook containing the complete analysis workflow
